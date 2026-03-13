@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktikum Minggu 3 - Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+
+    <!-- ── NAVBAR ─────────────────────── -->
+ <header class="header">
+  <div class="container header__container">
+
+    <a href="#" class="header__logo">
+      <span class="logo__icon">🔷</span> Novia
+    </a>
+
+    <ul class="header__menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="header__action">
+      <button id="theme-toggle" class="theme-btn">🌙</button>
+      <a href="#contact" class="btn-hire">Hire Me</a>
+    </div>
+
+  </div>
+</header>
+
+  <!-- ── HERO SECTION ────────────────── -->
+ <section class="hero" id="home">
+  <div class="container hero__flex-container">
+    
+    <div class="hero__text-content">
+      <span class="hero__badge">Available for Work</span>
+      <h1 class="hero__title">
+        Halo, saya <span class="text-primary">Novia Fitri Ananda</span>
+      </h1>
+      <p class="hero__desc">
+        "Memadukan kreativitas dan teknologi untuk menciptakan pengalaman web yang memukau. 
+        Siap untuk membuat sesuatu yang luar biasa?"
+      </p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn-primary">Lihat Portfolio</a>
+        <a href="#contact" class="btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <div class="hero__photo-container">
+      <div class="hero__photo-wrapper">
+        <img src="novia_profil.png" alt="Foto Novia Fitri Ananda" class="hero__photo">
+      </div>
+    </div>
+
+  </div>
+
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="container about__wrapper">
+    
+    <div class="about__image">
+      <div class="image-frame">
+        <img src="about.png" alt="Tentang Novia">
+      </div>
+    </div>
+
+    <div class="about__text">
+      <h2 class="about__pill-title">About Me!!</h2>
+      <p>
+        Saya Novia Fitri Ananda, seorang mahasiswi Sistem Informasi Universitas Muhammadiyah Sumatera Utara. 
+        Melalui ini, saya berusaha memberikan lebih dari sekedar kode. Saya percaya bahwa sebuah karya digital 
+        harus memiliki jiwa di mana fungsi sistem informasi bertemu dengan estetika desain yang modern.
+      </p>
+
+      <h2 class="about__pill-title">Education</h2>
+      <div class="education__item">
+        <p class="year">2024 - Now</p>
+        <p class="campus">Universitas Muhammadiyah Sumatera Utara,</p>
+        <p class="major">Prodi Sistem Informasi</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <h2 class="section-title">Project Saya</h2>
+    
+    <div class="portfolio__grid">
+      
+      <div class="portfolio__card">
+        <div class="portfolio__img">
+          <img src="project1.png" alt="Project 1">
+        </div>
+        <div class="portfolio__info">
+          <h3>Static Web Development</h3>
+          <p>Biodata & Portfolio Foundation</p>
+          <a href="https://nviaftrr.github.io/prak-pemograman-web-dasar/" target="_blank" class="btn-primary">Lihat Detail</a>
+        </div>
+      </div>
+
+      <div class="portfolio__card">
+        <div class="portfolio__img-figma">
+          <iframe 
+            style="border: none; width: 100%; height: 100%;" 
+            src="https://embed.figma.com/proto/12xWjix1TjHLCYPoUxBoL7/novia?node-id=2003-73&viewport=-145%2C171%2C0.77&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&embed-host=share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="portfolio__info">
+          <h3>UI/UX Design - Figma</h3>
+          <p>Prototipe desain aplikasi interaktif menggunakan Figma.</p>
+          <a href="https://www.figma.com/proto/12xWjix1TjHLCYPoUxBoL7/novia" target="_blank" class="btn-primary">Buka di Figma</a>
+        </div>
+      </div>
+
+      <div class="portfolio__card">
+  <div class="portfolio__img">
+    <img src="project3.png" alt="CRUD Java NetBeans">
+  </div>
+  <div class="portfolio__info">
+    <h3>Java Desktop CRUD</h3>
+    <p>Aplikasi manajemen data menggunakan Java Swing & MySQL. Lihat proses pembuatannya di YouTube.</p>
+    
+    <a href="https://youtu.be/AFqEpzkQzq8" target="_blank" class="btn-primary">
+      Buka di Youtobe
+    </a>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+</section>
+<section class="skills" id="skills">
+  <div class="container">
+    <h2 class="section-title">Keahlian Saya</h2>
+    <p class="section-subtitle">Teknologi yang saya kuasai</p>
+
+    <div class="skills__grid">
+      <div class="skill-card">
+        <div class="skill-card__icon">&#128195;</div>
+        <h3>HTML5</h3>
+        <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__icon">&#127912;</div>
+        <h3>CSS3</h3>
+        <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__icon">&#9889;</div>
+        <h3>JavaScript</h3>
+        <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__icon">&#128279;</div>
+        <h3>Git & GitHub</h3>
+        <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__icon">&#9881;</div>
+        <h3>React</h3>
+        <p>Component-based development dengan hooks dan state management.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__icon">&#128640;</div>
+        <h3>Performance</h3>
+        <p>Optimasi loading, image compression, dan Core Web Vitals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact__glass-card">
+      <h2 class="contact__title">Hubungi Saya</h2>
+      <div class="title-line"></div>
+
+      <form class="contact__form">
+        <input type="text" placeholder="Nama Anda" class="form__input">
+        <input type="email" placeholder="Email Anda" class="form__input">
+        <textarea placeholder="Pesan Anda" class="form__input form__textarea"></textarea>
+        
+        <button type="submit" class="btn-send">Kirim Pesan</button>
+      </form>
+
+      <div class="contact__social-group">
+        <a href="mailto:nviftrr@gmail.com" class="social-pill">Email</a>
+        <a href="https://wa.me/6282283604452" target="_blank" class="social-pill">WhatsApp</a>
+        <a href="https://www.instagram.com/_oviia/" target="_blank" class="social-pill">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__content">
+    <div class="footer__logo">
+      <span>&#9670; Novia</span>
+    </div>
+
+    <div class="footer__copyright">
+      <p>&copy; 2026 NOVIA FITRI ANANDA. Dibuat dengan HTML & CSS murni.</p>
+    </div>
+
+    <nav class="footer__nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+    </nav>
+  </div>
+</footer>
+
+  <script>
+  // Fungsi untuk mendeteksi scroll
+  window.addEventListener('scroll', function() {
+    const header = document.querySelector('.header');
+    
+    // Jika layar di-scroll lebih dari 50 pixel ke bawah
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled'); // Tambah class 'scrolled'
+    } else {
+      header.classList.remove('scrolled'); // Hapus class kalau balik ke atas
+    }
+  });
+</script>
+<script>
+  const toggleBtn = document.getElementById('theme-toggle');
+
+  // 1. Logika untuk ganti tema (Dark/Light)
+  toggleBtn.addEventListener('click', () => {
+    // Cek apakah sekarang lagi dark atau bukan
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+    
+    if (currentTheme === 'dark') {
+      // Kalau lagi gelap, ganti ke terang
+      document.documentElement.setAttribute('data-theme', 'light');
+      toggleBtn.textContent = '🌙'; // Ikon jadi bulan
+    } else {
+      // Kalau lagi terang, ganti ke gelap
+      document.documentElement.setAttribute('data-theme', 'dark');
+      toggleBtn.textContent = '☀️'; // Ikon jadi matahari
+    }
+  });
+
+  // 2. Logika Sticky Navbar (Biar pas di-scroll tampilannya berubah)
+  window.addEventListener('scroll', function() {
+    const header = document.querySelector('.header');
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+</script>
+
+</script>
+</body>
+</html>
